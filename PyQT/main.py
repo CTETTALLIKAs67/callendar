@@ -1,7 +1,6 @@
 import sys
 from PyQt6.QtWidgets import QApplication, QGridLayout, QWidget, QPushButton
 import datetime
-import to_do_list
 
 class Callendar(QWidget):
     def __init__(self):
@@ -29,7 +28,6 @@ class Callendar(QWidget):
         for i in range(0, len(self.callendar_date)):
             dateButton = QPushButton(str(self.callendar_date[i]))
             layout.addWidget(dateButton, i // 7, i % 7)
-            dateButton.clicked.connect()
         self.setLayout(layout)
 
 
